@@ -1,0 +1,13 @@
+{
+  "name": "taskflow-desktop",
+  "version": "0.1.0",
+  "description": "Taskflow desktop application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --enable-logging"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0"
+  }
+}
